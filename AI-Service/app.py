@@ -46,6 +46,8 @@ except Exception as e:
 try:
     if FACE_RECOGNITION_SERVICE_AVAILABLE:
         from routes.face_routes import face_bp, init_face_routes
+import utils.transport
+import utils.session
         app.register_blueprint(face_bp, url_prefix='/api/face')
         init_face_routes(face_recognition_service)
         logger.info("Blueprint de reconnaissance faciale enregistré")
