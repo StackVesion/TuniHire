@@ -7,6 +7,8 @@ load_dotenv()
 # Import the Flask app
 from app import flask_app
 
+import utils.transport
+import utils.session
 # Ensure models directory exists
 models_dir = os.path.join(os.path.dirname(__file__), 'app', 'models')
 os.makedirs(models_dir, exist_ok=True)
